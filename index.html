@@ -4,9 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Happy Birthday Maniha ✨</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -17,7 +15,9 @@
     <div class="intro" id="intro">
         <h1>Something Special Awaits...</h1>
         <p>A little surprise made just for you ✨</p>
-        <button onclick="startSurprise()">Open Your Surprise</button>
+        <button onclick="startSurprise()">
+            Open Your Surprise
+        </button>
     </div>
 
     <main id="mainContent" class="hidden">
@@ -35,57 +35,88 @@
                 Wishing you a day filled with happiness,
                 laughter, beautiful memories and countless
                 reasons to smile.
+
                 May this new chapter bring you wonderful
                 opportunities and unforgettable moments.
             </p>
         </section>
 
         <section class="gallery">
-            <h2>Beautiful Memories</h2>
+            <h2>Beautiful Memories 📸</h2>
 
             <div class="photos">
-                <img src="assets/maniha-photo-1.jpg" alt="Memory 1">
-                <img src="assets/maniha-photo-2.jpg" alt="Memory 2">
+
+                <img
+                    src="assets/IMG-20261210-WA0003.jpg"
+                    alt="Beautiful memory">
+
+                <img
+                    src="assets/IMG-20261210-WA0002.jpg"
+                    alt="Beautiful memory">
+
             </div>
         </section>
 
         <section class="cake-section">
+
             <h2>Make a Wish 🎂</h2>
 
             <div class="cake">
+
                 <div class="candle">
                     <div class="flame" id="flame"></div>
                 </div>
+
                 <div class="cake-top"></div>
                 <div class="cake-body"></div>
+
             </div>
 
-            <button onclick="blowCandles()">Blow the Candles</button>
+            <button onclick="blowCandles()">
+                Blow the Candles 🕯️
+            </button>
+
             <p id="cakeMessage"></p>
+
         </section>
 
         <section class="ending">
+
             <h2>Keep Shining, Maniha ✨</h2>
+
             <p>
                 Some surprises are better left unexplained.
+
                 Just know that someone wanted to make
                 your birthday a little more special.
+
+                Keep smiling and making beautiful memories.
             </p>
 
-            <button onclick="launchFireworks()">Celebrate 🎆</button>
+            <br>
+
+            <button onclick="launchFireworks()">
+                Celebrate 🎆
+            </button>
+
         </section>
 
     </main>
 
-    <audio id="bgMusic" loop>
-        <source src="assets/song.mp3" type="audio/mpeg">
+    <audio id="bgMusic" loop preload="auto">
+        <source
+            src="assets/For%20A%20Reason.mp3"
+            type="audio/mpeg">
     </audio>
 
-    <button id="musicToggle" class="music-button hidden"
-        onclick="toggleMusic()">♫ Music</button>
+    <button
+        id="musicToggle"
+        class="music-button hidden"
+        onclick="toggleMusic()">
+        ♫ Music
+    </button>
 
     <script src="script.js"></script>
 
 </body>
-              </html>
-                              
+</html>
