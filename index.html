@@ -2,121 +2,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Happy Birthday Maniha ✨</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Maniha 💜</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <div id="stars"></div>
+  <div class="stars"></div>
+  <canvas id="fireworks"></canvas>
 
-    <div class="intro" id="intro">
-        <h1>Something Special Awaits...</h1>
-        <p>A little surprise made just for you ✨</p>
-        <button onclick="startSurprise()">
-            Open Your Surprise
-        </button>
+  <audio id="bgMusic" loop>
+    <source src="assets/For A Reason.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="intro" id="intro">
+    <div class="intro-content">
+      <div class="intro-star">✦</div>
+      <p>A LITTLE SURPRISE FOR YOU</p>
+      <h1>Something Special Awaits...</h1>
+      <button onclick="startSurprise()">Open Your Surprise ✨</button>
     </div>
+  </div>
 
-    <main id="mainContent" class="hidden">
+  <main id="mainContent" class="hidden">
 
-        <section class="hero">
-            <p class="small-heading">A SPECIAL DAY FOR</p>
-            <h1>Happy Birthday</h1>
-            <h2>Maniha ✨</h2>
-            <p>May your day be as beautiful as the stars.</p>
-        </section>
+    <header class="hero">
+      <div class="hero-glow"></div>
+      <p class="eyebrow">A SPECIAL DAY FOR A SPECIAL FRIEND</p>
+      <h1>Happy Birthday</h1>
+      <h2>Maniha 💜</h2>
+      <p class="hero-message">
+        Today is all about celebrating you.
+        May your day be filled with happiness,
+        laughter and beautiful memories.
+      </p>
+      <a href="#birthdayWish" class="explore-btn">Let's Celebrate ↓</a>
+    </header>
 
-        <section class="wish">
-            <h2>A Little Birthday Wish 💜</h2>
-            <p>
-                Wishing you a day filled with happiness,
-                laughter, beautiful memories and countless
-                reasons to smile.
+    <section class="wish-section" id="birthdayWish">
+      <p class="small-heading">A LITTLE BIRTHDAY WISH</p>
+      <h2>Wishing You the Best ✨</h2>
+      <p>
+        May this new chapter bring you countless reasons to smile,
+        wonderful opportunities and memories worth keeping forever.
+        Keep shining, keep growing and never stop being yourself.
+      </p>
+      <div class="wish-decoration">✧ 💜 ✧</div>
+    </section>
 
-                May this new chapter bring you wonderful
-                opportunities and unforgettable moments.
-            </p>
-        </section>
+    <section class="gallery" id="gallery">
+      <p class="small-heading">A COLLECTION OF MOMENTS</p>
+      <h2>Memories That Shine ✨</h2>
+      <p class="gallery-intro">Every picture holds a little story.</p>
 
-        <section class="gallery">
-            <h2>Beautiful Memories 📸</h2>
+      <div class="memory-stage">
+        <div class="memory memory-one">
+          <img src="assets/IMG-20261210-WA0003.jpg" alt="First memory">
+          <div class="memory-caption">
+            <span>01</span>
+            A moment to remember ✨
+          </div>
+        </div>
 
-            <div class="photos">
+        <div class="memory memory-two">
+          <img src="assets/IMG-20261210-WA0002.jpg" alt="Second memory">
+          <div class="memory-caption">
+            <span>02</span>
+            Another beautiful moment 💜
+          </div>
+        </div>
+      </div>
+    </section>
 
-                <img
-                    src="assets/IMG-20261210-WA0003.jpg"
-                    alt="Beautiful memory">
+    <section class="cake-section">
+      <p class="small-heading">MAKE A WISH</p>
+      <h2>A Birthday Cake Just for You 🎂</h2>
+      <p>Tap the button and let the celebration begin.</p>
 
-                <img
-                    src="assets/IMG-20261210-WA0002.jpg"
-                    alt="Beautiful memory">
+      <div class="cake">
+        <div class="candle">
+          <div class="flame" id="flame">🔥</div>
+        </div>
+        <div class="cake-top"></div>
+        <div class="cake-middle"></div>
+        <div class="cake-bottom"></div>
+      </div>
 
-            </div>
-        </section>
+      <button class="wish-button" id="blowButton" onclick="blowCandles()">
+        Make a Wish ✨
+      </button>
+      <p id="wishMessage" class="wish-message"></p>
+    </section>
 
-        <section class="cake-section">
+    <section class="ending">
+      <div class="ending-star">✦</div>
+      <h2>One Last Thing...</h2>
+      <p>
+        Some surprises are better left unexplained.
+        Just know that someone wanted to make your birthday
+        a little more special.
+      </p>
+      <div class="ending-heart">💜</div>
+      <h3>Once Again, Happy Birthday!</h3>
+    </section>
 
-            <h2>Make a Wish 🎂</h2>
+    <footer>
+      <button class="music-button" id="musicToggle" onclick="toggleMusic()">
+        ♫ Music On
+      </button>
+      <p class="creator-credit">
+        Made by someone who knows more about coding than user experience. 💻✨
+      </p>
+    </footer>
 
-            <div class="cake">
+  </main>
 
-                <div class="candle">
-                    <div class="flame" id="flame"></div>
-                </div>
-
-                <div class="cake-top"></div>
-                <div class="cake-body"></div>
-
-            </div>
-
-            <button onclick="blowCandles()">
-                Blow the Candles 🕯️
-            </button>
-
-            <p id="cakeMessage"></p>
-
-        </section>
-
-        <section class="ending">
-
-            <h2>Keep Shining, Maniha ✨</h2>
-
-            <p>
-                Some surprises are better left unexplained.
-
-                Just know that someone wanted to make
-                your birthday a little more special.
-
-                Keep smiling and making beautiful memories.
-            </p>
-
-            <br>
-
-            <button onclick="launchFireworks()">
-                Celebrate 🎆
-            </button>
-
-        </section>
-
-    </main>
-
-    <audio id="bgMusic" loop preload="auto">
-        <source
-            src="assets/For%20A%20Reason.mp3"
-            type="audio/mpeg">
-    </audio>
-
-    <button
-        id="musicToggle"
-        class="music-button hidden"
-        onclick="toggleMusic()">
-        ♫ Music
-    </button>
-
-    <script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
 </html>
